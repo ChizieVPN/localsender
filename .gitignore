@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LocalSender: локальные данные и артефакты проверки (не для Git)
+host_data/
+participant_received/
+test_data_stage1/
+test_data/
+*.part
+build/
+dist/
+installer/
